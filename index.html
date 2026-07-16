@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CareLine AI — 24/7 After-Hours Intake for Home Care Agencies</title>
-<meta name="description" content="Your agency answers every after-hours referral call in 3 rings. AI intake agent live in 48 hours. $497 setup, $197/mo.">
+<title>CareLine AI — Talk to the After-Hours Agent Live</title>
+<meta name="description" content="Talk to CareLine AI's after-hours intake agent yourself. Role-play a family calling about care for a parent, right in your browser.">
 <style>
   :root{--navy:#0f2a43;--teal:#0e8074;--teal-dark:#0a5f56;--bg:#f7f9fa;--ink:#1c2b36;--muted:#5b6b76;}
   *{margin:0;padding:0;box-sizing:border-box}
@@ -22,26 +22,12 @@
   .card{background:#fff;border:1px solid #e3e9ed;border-radius:10px;padding:22px}
   .card b{display:block;margin-bottom:6px;color:var(--navy)}
   .card p{color:var(--muted);font-size:.95rem}
-  .price{background:#fff;border:2px solid var(--teal);border-radius:12px;padding:32px;text-align:center;max-width:420px;margin:0 auto}
-  .price .big{font-size:2.4rem;font-weight:700;color:var(--navy)}
-  .price ul{list-style:none;margin:18px 0;color:var(--muted);text-align:left}
-  .price li{padding:5px 0 5px 26px;position:relative}
-  .price li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
   .demo-band{background:#e8f4f2;text-align:center;border-top:1px solid #d2e6e3;border-bottom:1px solid #d2e6e3}
   .muted{color:var(--muted)}
   footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.9rem}
-  .guarantee{font-size:.9rem;color:var(--muted);margin-top:14px}
-  .tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;align-items:stretch}
-  .tier{background:#fff;border:1px solid #e3e9ed;border-radius:14px;padding:26px 22px;display:flex;flex-direction:column;position:relative}
-  .tier.pop{border:2px solid var(--teal);box-shadow:0 8px 30px rgba(14,128,116,.16)}
-  .tier .badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--teal);color:#fff;font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;white-space:nowrap}
-  .tier .tname{font-weight:700;color:var(--navy);font-size:1.05rem}
-  .tier .tprice{font-size:2rem;font-weight:800;color:var(--navy);margin:6px 0 2px}
-  .tier .tprice span{font-size:.9rem;font-weight:400;color:var(--muted)}
-  .tier .tsub{color:var(--muted);font-size:.85rem;margin-bottom:14px}
-  .tier ul{list-style:none;margin:0 0 20px;flex:1}
-  .tier li{padding:5px 0 5px 24px;position:relative;color:var(--ink);font-size:.9rem}
-  .tier li:before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:700}
+  .pricing-teaser{text-align:center;padding:40px 0}
+  .pricing-teaser a{color:var(--teal);font-weight:600;text-decoration:none}
+  .pricing-teaser a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -51,14 +37,14 @@
     <h1>Your agency answers every after-hours call.<br>Even the ones at 9pm on a Friday.</h1>
     <p>Families and case managers sign with whoever picks up first. A warm AI receptionist answers in 3 rings, captures the caller, and texts your coordinator to call them back. 24/7, no missed referrals.</p>
     <button class="btn" onclick="startDemo()">🎧 Talk to the agent live</button>
-    <a class="btn btn-ghost" href="#pricing">Pricing</a>
+    <a class="btn btn-ghost" href="pricing.html">See pricing</a>
   </div>
 </header>
 
 <section class="demo-band" id="demo">
   <div class="wrap">
     <h2>Hear it yourself, right now</h2>
-    <p class="muted">Click below and role-play a family member calling after hours about care for a parent. No signup, runs in your browser.</p>
+    <p class="muted">Click below and role-play a family member calling after hours about care for a parent. No signup, runs in your browser, takes about 2 minutes.</p>
     <p style="margin-top:20px"><button class="btn" onclick="startDemo()">🎧 Start live demo call</button></p>
     <p class="muted" id="demo-status" style="margin-top:12px"></p>
   </div>
@@ -75,57 +61,10 @@
   </div>
 </section>
 
-<section id="pricing">
+<section class="pricing-teaser">
   <div class="wrap">
-    <h2 style="text-align:center">Plans</h2>
-    <p class="muted" style="text-align:center;max-width:560px;margin:0 auto 32px">Less than a part-time weekend receptionist, and it never calls in sick. One missed placement a month more than pays for it.</p>
-    <div class="tiers">
-
-      <div class="tier">
-        <div class="tname">After-Hours Cover</div>
-        <div class="tprice">$297<span>/mo</span></div>
-        <div class="tsub">Nights, weekends &amp; holidays</div>
-        <ul>
-          <li>Answers every call you'd otherwise miss</li>
-          <li>Captures name, number &amp; best callback time</li>
-          <li>Instant text + email to your coordinator</li>
-          <li>Custom-trained on your agency</li>
-          <li>Live in 48 hours</li>
-        </ul>
-        <a class="btn" href="mailto:fhdchnd@gmail.com?subject=CareLine%20AI%20-%20After-Hours%20Cover">Start</a>
-      </div>
-
-      <div class="tier pop">
-        <div class="badge">Most popular</div>
-        <div class="tname">24/7 Reception</div>
-        <div class="tprice">$497<span>/mo</span></div>
-        <div class="tsub">Round-the-clock, every call</div>
-        <ul>
-          <li>Everything in After-Hours, all day too</li>
-          <li>Unlimited calls, no per-call fees</li>
-          <li>English &amp; Spanish</li>
-          <li>Priority callback flagging</li>
-          <li>Changes &amp; re-training included</li>
-        </ul>
-        <a class="btn" href="mailto:fhdchnd@gmail.com?subject=CareLine%20AI%20-%2024%2F7%20Reception">Get set up this week</a>
-      </div>
-
-      <div class="tier">
-        <div class="tname">Multi-Site Growth</div>
-        <div class="tprice">$897<span>/mo</span></div>
-        <div class="tsub">For agencies with multiple offices</div>
-        <ul>
-          <li>Everything in 24/7 Reception</li>
-          <li>Multiple locations &amp; phone numbers</li>
-          <li>Monthly missed-call &amp; recovery report</li>
-          <li>Quarterly optimization call</li>
-          <li>Priority support</li>
-        </ul>
-        <a class="btn" href="mailto:fhdchnd@gmail.com?subject=CareLine%20AI%20-%20Multi-Site">Talk to us</a>
-      </div>
-
-    </div>
-    <p class="guarantee" style="text-align:center">$497 one-time setup, <b>waived for founding clients this month</b>. 30-day money-back guarantee, cancel anytime. No medical or insurance data collected, so there's nothing new to make HIPAA-compliant.</p>
+    <p class="muted">Less than a part-time weekend receptionist, and it never calls in sick.</p>
+    <p style="margin-top:8px"><a href="pricing.html">See plans and pricing &rarr;</a></p>
   </div>
 </section>
 
